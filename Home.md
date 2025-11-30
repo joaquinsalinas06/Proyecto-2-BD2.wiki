@@ -10,7 +10,8 @@
     - Flujo de Datos
 
 3. Backend – Indexación y Recuperación de Información
-    - 3.1 Índice Invertido para Texto (#indexacion-para-multimediza)
+    - 3.1 Índice Invertido para Texto 
+
         - [Implementación propia ]( implementación_propia.rmd )
         - [Implementación postgres] ( implementación_postgres.rmd)
      
