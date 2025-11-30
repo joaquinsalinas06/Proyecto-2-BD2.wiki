@@ -13,7 +13,7 @@
     - 3.1 Índice Invertido para Texto 
 
         - [Implementación propia ]( implementación_propia.rmd )
-        - [Implementación postgres] ( implementación_postgres.rmd)
+        - [Implementación postgres](implementación_postgres.rmd)
         - [cuadro comparativo ](cuadro_comparativo.rmd)
 
 
