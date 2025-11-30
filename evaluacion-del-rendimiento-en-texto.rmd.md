@@ -5,6 +5,7 @@ La siguiente tabla resume los resultados obtenidos en nuestra **implementación 
 - **Construcción del Índice**: tiempo necesario para procesar las canciones y generar las estructuras internas de búsqueda.  
 - **Búsqueda Semántica**: tiempo requerido para responder una consulta de similitud.  
 - **Total**: suma de ambos tiempos.
+- [para ver  todas las capturas de pantalla ir al siguiente pagina]()
 
 | Cantidad de Canciones | Construcción del Índice (s) | Búsqueda Semántica (s) | Total (s) |
 |----------------------|-----------------------------|------------------------|-----------|
