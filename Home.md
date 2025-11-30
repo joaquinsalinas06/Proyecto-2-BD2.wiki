@@ -1,11 +1,11 @@
 # Índice del Proyecto "Mapeando el Caos: Indexación y Organización de Datos No Estructurados para Datos Multimedia"
 
-1. [Introducción](#introduccion)
+1. Introducción
     - Descripción del Proyecto
     - Justificación de la Necesidad de una Base de Datos Multimodal
     - Alcance del Proyecto
 
-2. [Arquitectura del Proyecto](#arquitectura-del-proyecto)
+2. Arquitectura del Proyecto
     - Visión General
     - Flujo de Datos
 
@@ -20,34 +20,34 @@
 
 
      
-    - 3.2 [Indexación para Multimedia](#indexacion-para-multimedia)
+    - 3.2 Indexación para Multimedia
         - Extracción de Características
         - Construcción del Diccionario Visual o Acústico
         - KNN y KNN con Indexación Invertida
 
-4. [Frontend – Interfaz Gráfica](#frontend-interfaz-grafica)https://github.com/joaquinsalinas06/Proyecto-2-BD2/wiki/_new
+4. Frontend – Interfaz Gráfica
     - Diseño de la Interfaz
     - Funcionalidades
     - Capturas de Pantalla
 
-5. [Experimentos y Evaluación de Desempeño](#experimentos-y-evaluacion-de-desempeno)
+5. Experimentos y Evaluación de Desempeño
     -5.1 [Evaluación del Rendimiento en Texto](evaluacion-del-rendimiento-en-texto.rmd)
         - Comparación con PostgreSQL
         - Métricas de Evaluación
-    -5.2 [Evaluación del Rendimiento en Multimedia](#evaluacion-del-rendimiento-en-multimedia)
+    -5.2 Evaluación del Rendimiento en Multimedia
         - Algoritmos KNN Secuencial vs KNN Indexado
         - PostgreSQL vs KNN
         - Impacto de la Dimensionalidad
 
-6. [Resultados y Discusión](#resultados-y-discusion)
+6. Resultados y Discusión
     - Resultados Experimentales
     - Análisis Crítico
 
-7. [Conclusión](#conclusion)
+7. Conclusión
     - Resumen de Logros
     - Áreas de Mejora y Trabajo Futuro
 
-8. [Documentación Técnica y Código](#documentacion-tecnica-y-codigo)
+8. Documentación Técnica y Código
     - GitHub Repositorio
     - Docker Compose
 
