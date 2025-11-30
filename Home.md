@@ -14,6 +14,11 @@
 
         - [Implementación propia ]( implementación_propia.rmd )
         - [Implementación postgres] ( implementación_postgres.rmd)
+        - [cuadro comparativo ](cuadro_comparativo.rmd)
+
+
+
+
      
     - 3.2 [Indexación para Multimedia](#indexacion-para-multimedia)
         - Extracción de Características
