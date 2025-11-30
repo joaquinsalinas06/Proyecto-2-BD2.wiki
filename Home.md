@@ -11,8 +11,8 @@
 
 3. Backend – Indexación y Recuperación de Información
     - 3.1 Índice Invertido para Texto
-        - [Implementación propia ](#implementación_propia.rmd)
-        - [Implementación postgres] (#implementación_postgres.rmd)
+        - [Implementación propia ]( implementación_propia.rmd )
+        - [Implementación postgres] (implementación_postgres.rmd)
      
     - 3.2 [Indexación para Multimedia](#indexacion-para-multimedia)
         - Extracción de Características
