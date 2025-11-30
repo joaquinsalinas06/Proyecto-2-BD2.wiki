@@ -11,7 +11,7 @@
 
 3. [Backend – Indexación y Recuperación de Información](#backend-indexacion-y-recuperacion-de-informacion)
 
-    3.1 [Índice Invertido para Texto](#indice-invertido-para-texto)
+    3.1 [Índice Invertido para Texto](Índice_Invertido_para_Texto.rmd)
 
         - Preprocesamiento del Texto
         - Algoritmos y Técnicas
