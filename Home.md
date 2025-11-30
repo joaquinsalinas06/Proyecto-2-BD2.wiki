@@ -11,11 +11,10 @@
 
 3. [Backend – Indexación y Recuperación de Información](#backend-indexacion-y-recuperacion-de-informacion)
 
-    3.1 [Índice Invertido para Texto](Índice_Invertido_para_Texto.rmd)
-
-        - Preprocesamiento del Texto
-        - Algoritmos y Técnicas
-        - Consultas y Búsqueda
+    3.1 [Índice Invertido para Texto]
+        - Implementación propia (mplementación_propia.rmd)
+        - Implementación postgres (mplementación_postgres.rmd)
+     
 
     3.2 [Indexación para Multimedia](#indexacion-para-multimedia)
 
