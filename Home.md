@@ -10,10 +10,15 @@
     - Flujo de Datos
 
 3. [Backend – Indexación y Recuperación de Información](#backend-indexacion-y-recuperacion-de-informacion)
+
     3.1 [Índice Invertido para Texto](#indice-invertido-para-texto)
+
         - Preprocesamiento del Texto
+
         - Algoritmos y Técnicas
+
         - Consultas y Búsqueda
+
     3.2 [Indexación para Multimedia](#indexacion-para-multimedia)
         - Extracción de Características
         - Construcción del Diccionario Visual o Acústico
