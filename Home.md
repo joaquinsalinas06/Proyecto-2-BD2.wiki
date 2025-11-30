@@ -25,16 +25,16 @@
         - Construcción del Diccionario Visual o Acústico
         - KNN y KNN con Indexación Invertida
 
-4. [Frontend – Interfaz Gráfica](#frontend-interfaz-grafica)
+4. [Frontend – Interfaz Gráfica](#frontend-interfaz-grafica)https://github.com/joaquinsalinas06/Proyecto-2-BD2/wiki/_new
     - Diseño de la Interfaz
     - Funcionalidades
     - Capturas de Pantalla
 
 5. [Experimentos y Evaluación de Desempeño](#experimentos-y-evaluacion-de-desempeno)
-    5.1 [Evaluación del Rendimiento en Texto](#evaluacion-del-rendimiento-en-texto)
+    -5.1 [Evaluación del Rendimiento en Texto](evaluacion-del-rendimiento-en-texto.rmd)
         - Comparación con PostgreSQL
         - Métricas de Evaluación
-    5.2 [Evaluación del Rendimiento en Multimedia](#evaluacion-del-rendimiento-en-multimedia)
+    -5.2 [Evaluación del Rendimiento en Multimedia](#evaluacion-del-rendimiento-en-multimedia)
         - Algoritmos KNN Secuencial vs KNN Indexado
         - PostgreSQL vs KNN
         - Impacto de la Dimensionalidad
