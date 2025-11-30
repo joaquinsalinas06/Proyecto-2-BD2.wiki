@@ -14,9 +14,7 @@
     3.1 [Índice Invertido para Texto](#indice-invertido-para-texto)
 
         - Preprocesamiento del Texto
-
         - Algoritmos y Técnicas
-
         - Consultas y Búsqueda
 
     3.2 [Indexación para Multimedia](#indexacion-para-multimedia)
