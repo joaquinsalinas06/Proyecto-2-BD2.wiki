@@ -1,6 +1,6 @@
 # Índice del Proyecto "Mapeando el Caos: Indexación y Organización de Datos No Estructurados para Datos Multimedia"
 
-1. [Introducción ][Introduccion)
+1. [Introducción ](Introduccion)
     
 
 2. [Arquitectura del Proyecto](Arquitectura-del-proyecto)
