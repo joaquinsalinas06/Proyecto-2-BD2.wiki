@@ -1,6 +1,8 @@
 # Índice del Proyecto "Mapeando el Caos: Indexación y Organización de Datos No Estructurados para Datos Multimedia"
 
 1. [Introducción ](Introduccion)
+    
+
 
 2. Backend – Indexación y Recuperación de Información
     - 2.1 Índice Invertido para Texto 
@@ -29,5 +31,5 @@
 
 5. [Resultados y Discusión](Resultados-y-Discusión)
 
-7. [Conclusiones](Conclusiones)
+6. [Conclusiones](Conclusiones)
 
