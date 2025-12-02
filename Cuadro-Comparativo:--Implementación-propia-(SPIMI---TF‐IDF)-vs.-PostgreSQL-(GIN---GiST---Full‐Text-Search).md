@@ -1,4 +1,4 @@
-## **Comparación de complejidad entre la implementación propia y PostgreSQL GIN**
+## **Cuadro Comparativo:  Implementación propia (SPIMI   TF‐IDF) vs. PostgreSQL (GIN   GiST   Full‐Text Search)**
 
 | Categoría                | Implementación propia (SPIMI + TF-IDF)                          | PostgreSQL (GIN + Full-Text Search)                              |
 |--------------------------|------------------------------------------------------------------|-------------------------------------------------------------------|
