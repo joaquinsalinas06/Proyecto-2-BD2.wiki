@@ -34,6 +34,6 @@
         - [Algoritmos KNN Secuencial vs KNN Indexado](Algoritmos-KNN-Secuencial-vs-KNN-Indexado)
         - [PostgreSQL vs KNN](PostgreSQL-vs-KNN)
 
-6. [Resultados y Discusión](Resultados y Discusión)
+6. [Resultados y Discusión](Resultados-y-Discusión)
 
 7. Conclusiones
