@@ -31,8 +31,8 @@
         - Comparación con PostgreSQL
         - Métricas de Evaluación
     - 5.2 Evaluación del Rendimiento en Multimedia
-        - Algoritmos KNN Secuencial vs KNN Indexado
-        - PostgreSQL vs KNN
+        - [Algoritmos KNN Secuencial vs KNN Indexado](Algoritmos-KNN-Secuencial-vs-KNN-Indexado)
+        - [PostgreSQL vs KNN](PostgreSQL-vs-KNN)
 
 6. Resultados y Discusión
 
