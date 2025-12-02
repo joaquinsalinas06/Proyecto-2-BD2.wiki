@@ -3,7 +3,7 @@
 ## Rendimiento en Textual
 
 
-Nuestra implementación propia de indexación —basada en SPIMI, buckets con límite de tamaño y una fase de fusión externa  muestra un rendimiento fuertemente condicionado por la fragmentación del índice. Mientras que SPIMI permite una construcción inicial muy rápida gracias a la escritura secuencial, el incremento en el número de buckets introduce penalizaciones tanto en el merge como en las consultas. Cada búsqueda debe recorrer todos los buckets, reconstruir postings en memoria y calcular TF-IDF dinámicamente, lo que genera latencias entre 20 y 180 ms. En colecciones medianas, la necesidad de múltiples rondas de merge explica los picos de tiempo de construcción (≈45 s) y la variabilidad en el rendimiento.
+Nuestra implementación propia de indexación —basada en SPIMI, buckets con límite de tamaño y una fase de fusión externa— muestra un rendimiento fuertemente condicionado por la fragmentación del índice. Mientras que SPIMI permite una construcción inicial muy rápida gracias a la escritura secuencial, el incremento en el número de buckets introduce penalizaciones tanto en el merge como en las consultas. Cada búsqueda debe recorrer todos los buckets, reconstruir postings en memoria y calcular TF-IDF dinámicamente, lo que genera latencias entre 20 y 180 ms. En colecciones medianas, la necesidad de múltiples rondas de merge explica los picos de tiempo de construcción (≈45 s) y la variabilidad en el rendimiento.
 
 En contraste, PostgreSQL mantiene estructuras maduras orientadas a consulta eficiente: claves ordenadas en B-Trees, postings optimizados mediante posting lists y posting trees, FastUpdate para inserciones masivas y estrategias como Bitmap Heap Scan cuando se esperan resultados amplios. Estas optimizaciones permiten accesos logarítmicos y latencias prácticamente constantes entre 0.4 y 3 ms. La diferencia central radica en que PostgreSQL conserva un índice permanentemente ordenado y optimizado, mientras que nuestra solución depende de estructuras fragmentadas y reconstruidas dinámicamente en cada consulta, lo que explica la brecha de rendimiento entre ambas arquitecturas.
 
@@ -60,6 +60,16 @@ El análisis comparativo revela tres dimensiones clave de decisión:
 El esquema TF-IDF sobre histogramas visuales demuestra ser efectivo para capturar relevancia discriminativa. Palabras visuales raras (botones dorados, patrones específicos) obtienen altos valores IDF, dominando correctamente el cálculo de similitud, mientras que elementos comunes se penalizan automáticamente.
 
 La reducción de miles de descriptores SIFT a vectores de 2000 dimensiones mediante cuantización vectorial preserva poder discriminativo mientras hace viable el almacenamiento y la búsqueda. Este balance es fundamental: vocabularios muy pequeños pierden capacidad de distinción, mientras que vocabularios excesivamente grandes incrementan dimensionalidad sin ganancias proporcionales.
+
+## La Maldición de la Dimensionalidad en Multimedia
+
+Los experimentos revelan un fenómeno contra-intuitivo: trabajar en espacios de 2000 dimensiones (histogramas TF-IDF) introduce desafíos fundamentales que limitan la efectividad de métodos de búsqueda tradicionales.
+En dimensiones bajas (2D o 3D), la distancia euclidiana y la similitud coseno discriminan efectivamente entre puntos cercanos y lejanos. Sin embargo, al aumentar la dimensionalidad, todos los puntos tienden a ser equidistantes entre sí. Esto ocurre porque en espacios de alta dimensión, la mayoría del volumen se concentra en las "esquinas" del hipercubo, haciendo que la distancia entre cualquier par de puntos converja a un valor similar.
+Para nuestros histogramas de 2000 dimensiones, esto significa que la diferencia entre el vecino más cercano y el décimo más cercano puede ser mínima, reduciendo la confiabilidad del ranking. El problema se agrava con vocabularios de palabras visuales comunes: si 1800 de las 2000 dimensiones tienen valores casi constantes (fondos blancos, texturas genéricas), solo 200 dimensiones realmente discriminan, pero el cálculo de distancia considera todas por igual.
+
+La cuantización mediante K-Means mitiga parcialmente este problema al forzar representaciones sparse: la mayoría de las dimensiones del histograma tienen valor cero (palabras visuales ausentes), concentrando la información en dimensiones activas. La ponderación TF-IDF amplifica este efecto al reducir el peso de dimensiones poco informativas. Sin embargo, estas técnicas no eliminan completamente la maldición: incluso con sparsity, calcular similitud coseno sobre 2000 dimensiones introduce ruido que degrada la separabilidad.
+PostgreSQL pgvector mitiga la maldición mediante indexación aproximada: HNSW construye grafos navegables que explotan estructura local del espacio, evitando comparaciones exhaustivas. En contraste, nuestro KNN secuencial sufre el costo completo de operar en 2000 dimensiones, explicando parcialmente por qué pgvector mantiene tiempos constantes mientras el secuencial crece linealmente.
+
 
 ## Generalización a Audio
 
