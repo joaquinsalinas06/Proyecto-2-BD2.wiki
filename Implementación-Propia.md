@@ -6,9 +6,5 @@ Los buckets se almacenan secuencialmente y la cabecera del archivo mantiene cuá
 
 La búsqueda se realiza con TF-IDF usando coseno. La consulta se tokeniza, se obtiene el conjunto de postings de cada término recorriendo todos los buckets, se calculan pesos TF-IDF de la query y de los documentos, y se acumula el producto punto en un diccionario de puntajes sin cargar el índice entero en memoria. El método compute_tfidf_norms() recorre el índice final para obtener df(term), calcular pesos y escribir las normas de cada documento en el DocumentFile. Esto permite que la recuperación sea consistente sin estructuras auxiliares adicionales.
 
-## **Implementación SQL**
-
-La versión SQL usa tres tablas: una para documentos, otra para términos y otra para postings. La inserción consiste en generar las palabras del documento y ejecutar INSERT en las tablas correspondientes. El motor gestiona automáticamente índices, páginas, almacenamiento, planos de ejecución y fusiones internas, eliminando la necesidad de manejar límites de memoria, buckets y merges manuales.
-
-La consulta TF-IDF se implementa mediante JOIN entre las tablas de postings, términos y documentos, utilizando agregaciones para df(term) y expresiones aritméticas para los pesos TF-IDF. La normalización por coseno se calcula con CTEs o subconsultas y el motor se encarga de optimizar el acceso a datos mediante índices B-Tree y caches internos.   
+ 
 ![imp_pro](https://github.com/user-attachments/assets/5e026507-0fe9-4108-8926-f8277cc66540)
