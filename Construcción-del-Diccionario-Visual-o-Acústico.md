@@ -1,0 +1,1 @@
+Construcción del Diccionario Visual o Acústico
