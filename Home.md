@@ -36,9 +36,5 @@
         - Impacto de la Dimensionalidad
 
 6. Resultados y Discusión
-    - Resultados Experimentales
-    - Análisis Crítico
 
-7. Conclusión
-    - Resumen de Logros
-    - Áreas de Mejora y Trabajo Futuro
+7. Conclusiones
