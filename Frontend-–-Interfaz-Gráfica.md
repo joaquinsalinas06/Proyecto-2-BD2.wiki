@@ -1,1 +1,0 @@
-Frontend – Interfaz Gráfica
