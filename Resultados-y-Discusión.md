@@ -1,6 +1,11 @@
 # Resultados y Discusión
 
-...
+## Rendimiento en Textual
+
+
+Nuestra implementación propia de indexación —basada en SPIMI, buckets con límite de tamaño y una fase de fusión externa— muestra un rendimiento fuertemente condicionado por la fragmentación del índice. Mientras que SPIMI permite una construcción inicial muy rápida gracias a la escritura secuencial, el incremento en el número de buckets introduce penalizaciones tanto en el merge como en las consultas. Cada búsqueda debe recorrer todos los buckets, reconstruir postings en memoria y calcular TF-IDF dinámicamente, lo que genera latencias entre 20 y 180 ms. En colecciones medianas, la necesidad de múltiples rondas de merge explica los picos de tiempo de construcción (≈45 s) y la variabilidad en el rendimiento.
+
+En contraste, PostgreSQL mantiene estructuras maduras orientadas a consulta eficiente: claves ordenadas en B-Trees, postings optimizados mediante posting lists y posting trees, FastUpdate para inserciones masivas y estrategias como Bitmap Heap Scan cuando se esperan resultados amplios. Estas optimizaciones permiten accesos logarítmicos y latencias prácticamente constantes entre 0.4 y 3 ms. La diferencia central radica en que PostgreSQL conserva un índice permanentemente ordenado y optimizado, mientras que nuestra solución depende de estructuras fragmentadas y reconstruidas dinámicamente en cada consulta, lo que explica la brecha de rendimiento entre ambas arquitecturas.
 
 
 ## Rendimiento en Indexación Multimedia
