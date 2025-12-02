@@ -23,7 +23,7 @@
     - 3.2 Indexación para Multimedia
         - [Extracción de Características](Extracción-de-Características)
         - [Construcción del Diccionario Visual o Acústico](Construcción-del-Diccionario-Visual-o-Acústico)
-        - KNN y KNN con Indexación Invertida
+        - [KNN y KNN con Indexación Invertida](KNN-y-KNN-con-Indexación-Invertida)
 
 4. Frontend – Interfaz Gráfica
     - Diseño de la Interfaz
