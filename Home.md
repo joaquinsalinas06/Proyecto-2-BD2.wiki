@@ -31,10 +31,10 @@
     - Capturas de Pantalla
 
 5. Experimentos y Evaluación de Desempeño
-    -5.1 [Evaluación del Rendimiento en Texto](evaluacion-del-rendimiento-en-texto.rmd)
+    - [5.1 Evaluación del Rendimiento en Texto](evaluacion-del-rendimiento-en-texto.rmd)
         - Comparación con PostgreSQL
         - Métricas de Evaluación
-    -5.2 Evaluación del Rendimiento en Multimedia
+    - 5.2 Evaluación del Rendimiento en Multimedia
         - Algoritmos KNN Secuencial vs KNN Indexado
         - PostgreSQL vs KNN
         - Impacto de la Dimensionalidad
