@@ -21,7 +21,7 @@
         - [Construcción del Diccionario Visual o Acústico](Construcción-del-Diccionario-Visual-o-Acústico)
         - [KNN y KNN con Indexación Invertida](KNN-y-KNN-con-Indexación-Invertida)
 
-4. Frontend – Interfaz Gráfica
+4. [Frontend – Interfaz Gráfica](Frontend–Interfaz-Gráfica)
     - [Diseño de la Interfaz](Diseño-de-la-Interfaz)
     - [Funcionalidades](Funcionalidades)
     - [Capturas de Pantalla](Capturas-de-Pantalla)
