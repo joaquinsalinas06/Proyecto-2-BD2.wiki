@@ -69,8 +69,6 @@ El trabajo desarrollado abarca los siguientes componentes:
 - Benchmarks para multimedia (KNN vs KNN indexado vs PostgreSQL).
 - Tablas comparativas, gráficos y análisis crítico.
 
-### Documentación completa en wiki
-- Explicación del pipeline completo.
-- Conclusiones sobre eficiencia, trade-offs y limitaciones.
+
 
 En conjunto, el proyecto entrega un sistema multimodal funcional y analizado rigurosamente, permitiendo comparar enfoques prácticos para problemas reales de recuperación de información.
