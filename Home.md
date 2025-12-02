@@ -5,7 +5,7 @@
     - [Justificación de la Necesidad de una Base de Datos Multimodal](Justificación-de-la-Necesidad-de-una-Base-de-Datos-Multimodal)
     - [Alcance del Proyecto](Alcance-del-Proyecto)
 
-2. [Arquitectura del Proyecto](Arquitectura del proyecto)
+2. [Arquitectura del Proyecto](Arquitectura-del-proyecto)
     - Visión General
     - Flujo de Datos
 
