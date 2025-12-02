@@ -1,4 +1,5 @@
-Comparación de complejidad entre la implementación propia y PostgreSQL GIN
+## **Comparación de complejidad entre la implementación propia y PostgreSQL GIN**
+
 | Categoría                               | Implementación propia (SPIMI + TF-IDF)                                                    | PostgreSQL (GIN / GiST + Full-Text Search)                                                |
 |-----------------------------------------|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
 | Tipo de índice                          | Índice invertido SPIMI: buckets fijos + merge externo                                     | GIN o GiST sobre `tsvector` (índice invertido optimizado)                                 |
