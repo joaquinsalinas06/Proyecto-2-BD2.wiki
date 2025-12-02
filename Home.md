@@ -33,7 +33,6 @@
     - 5.2 Evaluación del Rendimiento en Multimedia
         - Algoritmos KNN Secuencial vs KNN Indexado
         - PostgreSQL vs KNN
-        - Impacto de la Dimensionalidad
 
 6. Resultados y Discusión
 
