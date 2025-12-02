@@ -7,6 +7,35 @@ Nuestra implementación propia de indexación —basada en SPIMI, buckets con l�
 
 En contraste, PostgreSQL mantiene estructuras maduras orientadas a consulta eficiente: claves ordenadas en B-Trees, postings optimizados mediante posting lists y posting trees, FastUpdate para inserciones masivas y estrategias como Bitmap Heap Scan cuando se esperan resultados amplios. Estas optimizaciones permiten accesos logarítmicos y latencias prácticamente constantes entre 0.4 y 3 ms. La diferencia central radica en que PostgreSQL conserva un índice permanentemente ordenado y optimizado, mientras que nuestra solución depende de estructuras fragmentadas y reconstruidas dinámicamente en cada consulta, lo que explica la brecha de rendimiento entre ambas arquitecturas.
 
+# Justificación de los Resultados Obtenidos
+
+La relación entre teoría e implementación se refleja claramente en los resultados experimentales. SPIMI ofrece un rendimiento secuencial muy eficiente, permitiendo una construcción rápida del índice mientras el número de buckets permanece bajo. Sin embargo, el límite de tamaño por bucket introduce una fragmentación controlada: evita archivos enormes, pero obliga a leer múltiples segmentos durante la búsqueda. Además, la fase de fusión externa penaliza fuertemente las colecciones medianas (8–16k documentos), lo que explica los picos de ~45 s en tiempos de construcción.
+
+En cuanto a la búsqueda, el rendimiento es aceptable pero inferior al de estructuras maduras. Cada consulta recorre todos los buckets y reconstruye las posting lists en memoria, generando latencias que oscilan entre 20 y 180 ms. PostgreSQL mantiene una ventaja significativa gracias al diseño de sus índices GIN y posting trees, logrando accesos logarítmicos y tiempos de búsqueda muy estables.
+
+## Diferencias Clave Frente a PostgreSQL
+
+### Implementación Propia
+- Lee múltiples buckets en cada consulta.
+- Reconstruye las posting lists cada vez.
+- Calcula TF-IDF dinámicamente sin estructuras permanentes.
+
+### PostgreSQL
+- Mantiene claves ordenadas en un B-Tree principal.
+- Optimiza postings mediante posting lists y posting trees.
+- Soporta búsquedas en O(log N).
+- Usa Bitmap Heap Scan para resultados grandes.
+- Utiliza FastUpdate para inserciones masivas.
+
+Estas optimizaciones permiten que PostgreSQL mantenga latencias estables entre 1 y 3 ms, mientras que la implementación propia varía entre 50 y 180 ms según el número de buckets.
+
+## Conclusión: Comparación de Rendimiento
+
+| Técnica | Construcción | Búsqueda |
+|---------|--------------|----------|
+| **Implementación Propia (SPIMI)** | Rápida al inicio; se degrada por merges externos sucesivos | 20–180 ms (dependiente del número de buckets) |
+| **PostgreSQL (GIN)** | Costosa pero estable y altamente optimizada | 0.4–3 ms (latencia prácticamente constante) |
+
 
 ## Rendimiento en Indexación Multimedia
 
