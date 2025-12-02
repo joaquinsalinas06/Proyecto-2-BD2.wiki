@@ -1,6 +1,9 @@
 # Índice del Proyecto "Mapeando el Caos: Indexación y Organización de Datos No Estructurados para Datos Multimedia"
 
 1. [Introducción ](introduccion.rmd )
+    - [Descripción del Proyecto](Descripción-del-Proyecto)
+    - [Justificación de la Necesidad de una Base de Datos Multimodal](Justificación-de-la-Necesidad-de-una-Base-de-Datos-Multimodal)
+    - [Alcance del Proyecto](Alcance-del-Proyecto)
 
 2. Arquitectura del Proyecto
     - Visión General
@@ -19,9 +22,9 @@
         - [KNN y KNN con Indexación Invertida](KNN-y-KNN-con-Indexación-Invertida)
 
 4. Frontend – Interfaz Gráfica
-    - Diseño de la Interfaz
-    - Funcionalidades
-    - Capturas de Pantalla
+    - [Diseño de la Interfaz](Diseño-de-la-Interfaz)
+    - [Funcionalidades](Funcionalidades)
+    - [Capturas de Pantalla](Capturas-de-Pantalla)
 
 5. Experimentos y Evaluación de Desempeño
     - [5.1 Evaluación del Rendimiento en Texto](evaluacion-del-rendimiento-en-texto.rmd)
@@ -34,3 +37,4 @@
 6. [Resultados y Discusión](Resultados-y-Discusión)
 
 7. [Conclusiones](Conclusiones)
+
