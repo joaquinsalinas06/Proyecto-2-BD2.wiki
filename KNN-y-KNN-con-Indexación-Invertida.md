@@ -1,1 +1,1 @@
-KNN y KNN con Indexación Invertida
+Con los histogramas TF-IDF pre-calculados, se implementa la búsqueda de K vecinos más cercanos (K-Nearest Neighbors). Se desarrollaron dos enfoques: un método secuencial y una versión (apróximada/optimizada) mediante indexación invertida.
