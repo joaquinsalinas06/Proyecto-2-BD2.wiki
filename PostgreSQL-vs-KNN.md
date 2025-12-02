@@ -1,4 +1,4 @@
-Para esta parte hemos comparado nuestras implementaciones contra PostgreSQL con la extensión pgvector, que es una de las soluciones más populares para manejar búsquedas de similitud en bases de datos relacionales. Básicamente, guardamos nuestros vectores TF-IDF de 2000 dimensiones directamente en PostgreSQL usando su tipo de dato VECTOR.
+Para esta parte hemos comparado nuestras implementaciones contra PostgreSQL con la extensión pgvector, que es una de las soluciones más populares para manejar búsquedas de similitud en bases de datos relacionales. Básicamente, guardamos nuestros vectores de 2000 dimensiones directamente en PostgreSQL usando su tipo de dato VECTOR.
 
 | Cantidad de Datos | KNN Secuencial (ms) | KNN Indexado (ms) | NKK PostgreSQL - PGVECTOR (ms) |
 |-------------------|---------------------|-------------------|--------------------------------|
