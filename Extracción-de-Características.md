@@ -2,7 +2,7 @@
 
 Para las imágenes usamos SIFT (Scale-Invariant Feature Transform), que básicamente busca puntos "interesantes" en una foto: esquinas, bordes, texturas distintivas. Lo genial de SIFT es que puede reconocer el mismo objeto aunque la foto esté rotada, más grande o pequeña, o tomada con diferente luz. Es como cuando reconoces a un amigo aunque lleve un sombrero o esté más lejos.
 
-SIFT encuentra estos puntos clave automáticamente y los describe usando 128 números. Una foto normal puede tener cientos o miles de estos puntos. Por ejemplo, una imagen de una camisa podría tener puntos clave en los botones, el cuello, las costuras, etc. Esto nos da una descripción muy beneficiosa de la imagen que captura tanto los detalles pequeños como la forma general.
+El algoritmo identifica automáticamente estos puntos clave y genera descriptores de 128 dimensiones para cada uno. Una imagen típica puede generar entre cientos y miles de descriptores locales. Por ejemplo, en una fotografía de una prenda de vestir, los puntos clave se concentran en elementos estructurales como botones, costuras, texturas del tejido y contornos. Esta representación distribuida captura simultáneamente detalles finos y la estructura global de la imagen. Con ello se puede distinguir entre diferentes tipos de tejidos (denim, seda, lana) al capturar patrones de gradientes locales que son característicos de cada material.
 
 ### MFCC para Audio
 
