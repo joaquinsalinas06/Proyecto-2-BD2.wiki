@@ -1,21 +1,12 @@
 ## **Comparación de complejidad entre la implementación propia y PostgreSQL GIN**
 
-| Categoría                               | Implementación propia (SPIMI + TF-IDF)                                                    | PostgreSQL (GIN / GiST + Full-Text Search)                                                |
-|-----------------------------------------|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| Tipo de índice                          | Índice invertido SPIMI: buckets fijos + merge externo                                     | GIN o GiST sobre `tsvector` (índice invertido optimizado)                                 |
-| Estructura interna                      | Buckets serializados (pickle). Sin compresión ni jerarquía                                | Páginas tipo B-Tree, posting lists comprimidas, posting trees para términos frecuentes    |
-| Representación del documento            | Bag-of-Words (tf). Sin posiciones                                                         | `tsvector`: lexemas normalizados + posiciones + pesos A/B/C/D                             |
-| Representación de la consulta           | `bow(query)` (tokens normalizados). Sin AND/OR/NOT                                        | `tsquery` (AND, OR, NOT, prefijos, frases, proximidad)                                    |
-| Proceso de búsqueda                     | Recorrido secuencial de buckets y fusión de postings                                      | GIN busca términos en O(log K) y evalúa operadores del `tsquery`                          |
-| Función de ranking                      | TF-IDF + similitud del coseno                                                             | `ts_rank` y `ts_rank_cd` (ranking según cobertura, proximidad, pesos)                    |
-| Almacenamiento del peso                 | Guarda `tf` en el índice; IDF calculado en consulta                                       | Guarda lexemas y postings; ranking calculado con `ts_rank`                                |
-| Soporte de operadores                   | No soporta operadores booleanos ni prefijos                                               | AND (&), OR (|), NOT (!), prefijos (:*), frases (<->)                                     |
-| Calidad de resultados                   | Semántica TF-IDF, pero sin posiciones                                                     | Resultados más relevantes: considera cercanía y pesos                                     |
-| Complejidad de búsqueda                 | O(#buckets + P) (lectura secuencial de disco)                                              | O(log K + P) (árbol + posting lists optimizadas)                                          |
-| Construcción del índice                 | SPIMI: O(N log N) por merges externos                                                     | GIN: O(N)–O(N log N), muy optimizado                                                      |
-| Inserción                               | O(1) amortizado; overflow → escritura del bucket completo                                  | Con fastupdate: O(1). Sin fastupdate: O(T log K)                                          |
-| Actualización y merges                  | Costosos (merge externo multi-ronda)                                                      | VACUUM maneja merges y limpieza de pending list                                           |
-| Espacio en disco                        | Alto: buckets fijos, sin compresión                                                       | Bajo: compresión interna, posting trees y reuso de páginas                                |
-| Escalabilidad                           | Degrada al aumentar # de buckets                                                          | Escala muy bien con millones de documentos                                                |
-| Procesamiento interno                   | Sin posiciones ni pesos por campo                                                         | `tsvector` con posiciones → permite mejor ranking y búsquedas más complejas              |
-| Top-k                                   | Requiere ordenar todos los scores                                                         | PostgreSQL puede optimizar con LIMIT y cortar temprano                                    |
+| Categoría                | Implementación propia (SPIMI + TF-IDF)                          | PostgreSQL (GIN + Full-Text Search)                              |
+|--------------------------|------------------------------------------------------------------|-------------------------------------------------------------------|
+| Tipo de índice           | SPIMI: buckets + merge externo                                   | GIN: índice invertido optimizado en árbol                         |
+| Representación           | Bag-of-Words (tf). Sin posiciones                                | tsvector: lexemas + posiciones + pesos                            |
+| Consulta                 | bow(query). Sin operadores booleanos                             | tsquery: AND, OR, NOT, prefijos, frases                           |
+| Ranking                  | TF-IDF + coseno                                                  | ts_rank / ts_rank_cd (proximidad, cobertura, pesos)               |
+| Búsqueda                 | O(#buckets + P), lectura secuencial                              | O(log K + P), acceso indexado eficiente                           |
+| Construcción del índice  | O(N log N), merges externos costosos                             | O(N)–O(N log N), bulk build optimizado                            |
+| Espacio                  | Mayor: buckets fijos, sin compresión                             | Menor: compresión interna + posting trees                         |
+| Escalabilidad            | Escala peor (más buckets → más merges)                           | Escala mejor (millones de documentos)                             |
