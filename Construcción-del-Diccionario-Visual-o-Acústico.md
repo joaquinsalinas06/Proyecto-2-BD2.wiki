@@ -1,5 +1,3 @@
-## Construcción del Diccionario Visual o Acústico
-
 La extracción de características genera un volumen considerable de descriptores locales por cada archivo multimedia: una imagen típica produce cientos o miles de vectores SIFT individuales. Comparar archivos directamente a este nivel de granularidad resulta computacionalmente ineficiente y plantea desafíos de escalabilidad. Se requiere, por tanto, una representación más compacta que preserve el poder discriminativo mientras reduce la dimensionalidad del problema.
 
 ### Del Vocabulario Visual al Histograma
