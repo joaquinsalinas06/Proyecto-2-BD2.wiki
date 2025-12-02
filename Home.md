@@ -36,4 +36,4 @@
 
 6. [Resultados y Discusión](Resultados-y-Discusión)
 
-7. Conclusiones
+7. [Conclusiones](Conclusiones)
