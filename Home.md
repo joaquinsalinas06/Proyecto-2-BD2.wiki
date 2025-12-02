@@ -20,9 +20,9 @@
         - [KNN y KNN con Indexación Invertida](KNN-y-KNN-con-Indexación-Invertida)
 
 4. [Frontend – Interfaz Gráfica](Frontend–Interfaz-Gráfica)
-    - [Diseño de la Interfaz](Diseño-de-la-Interfaz)
-    - [Funcionalidades](Funcionalidades)
-    - [Capturas de Pantalla](Capturas-de-Pantalla)
+    - Diseño de la Interfaz
+    - Funcionalidades
+    - Capturas de Pantalla
 
 5. Experimentos y Evaluación de Desempeño
     - [5.1 Evaluación del Rendimiento en Texto](evaluacion-del-rendimiento-en-texto.rmd)
