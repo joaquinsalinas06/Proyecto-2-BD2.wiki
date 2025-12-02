@@ -28,8 +28,8 @@
 
 5. Experimentos y Evaluación de Desempeño
     - [5.1 Evaluación del Rendimiento en Texto](evaluacion-del-rendimiento-en-texto.rmd)
-        - Comparación con PostgreSQL
-        - Métricas de Evaluación
+        - [Comparación con PostgreSQL](evaluacion-del-rendimiento-en-texto.rmd)
+        - [Métricas de Evaluación](evaluacion-del-rendimiento-en-texto.rmd)
     - 5.2 Evaluación del Rendimiento en Multimedia
         - [Algoritmos KNN Secuencial vs KNN Indexado](Algoritmos-KNN-Secuencial-vs-KNN-Indexado)
         - [PostgreSQL vs KNN](PostgreSQL-vs-KNN)
