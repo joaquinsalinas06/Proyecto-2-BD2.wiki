@@ -21,7 +21,7 @@
 
      
     - 3.2 Indexación para Multimedia
-        - Extracción de Características
+        - Extracción de Características (Extracción de Características.rmd)
         - Construcción del Diccionario Visual o Acústico
         - KNN y KNN con Indexación Invertida
 
