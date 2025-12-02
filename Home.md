@@ -1,38 +1,33 @@
 # Índice del Proyecto "Mapeando el Caos: Indexación y Organización de Datos No Estructurados para Datos Multimedia"
 
 1. [Introducción ](Introduccion)
-    
 
-2. [Arquitectura del Proyecto](Arquitectura-del-proyecto)
-    - Visión General
-    - Flujo de Datos
-
-3. Backend – Indexación y Recuperación de Información
-    - 3.1 Índice Invertido para Texto 
+2. Backend – Indexación y Recuperación de Información
+    - 2.1 Índice Invertido para Texto 
 
         - [Implementación propia ]( implementación_propia.rmd )
         - [Implementación postgres](implementación_postgres.rmd)
         - [cuadro comparativo ](cuadro_comparativo.rmd)
      
-    - 3.2 Indexación para Multimedia
+    - 2.2 Indexación para Multimedia
         - [Extracción de Características](Extracción-de-Características)
         - [Construcción del Diccionario Visual o Acústico](Construcción-del-Diccionario-Visual-o-Acústico)
         - [KNN y KNN con Indexación Invertida](KNN-y-KNN-con-Indexación-Invertida)
 
-4. [Frontend – Interfaz Gráfica](Frontend–Interfaz-Gráfica)
+3. [Frontend – Interfaz Gráfica](Frontend–Interfaz-Gráfica)
     - Diseño de la Interfaz
     - Funcionalidades
     - Capturas de Pantalla
 
-5. Experimentos y Evaluación de Desempeño
-    - [5.1 Evaluación del Rendimiento en Texto](evaluacion-del-rendimiento-en-texto.rmd)
+4. Experimentos y Evaluación de Desempeño
+    - [4.1 Evaluación del Rendimiento en Texto](evaluacion-del-rendimiento-en-texto.rmd)
         - [Comparación con PostgreSQL](evaluacion-del-rendimiento-en-texto.rmd)
         - [Métricas de Evaluación](evaluacion-del-rendimiento-en-texto.rmd)
-    - 5.2 Evaluación del Rendimiento en Multimedia
+    - 4.2 Evaluación del Rendimiento en Multimedia
         - [Algoritmos KNN Secuencial vs KNN Indexado](Algoritmos-KNN-Secuencial-vs-KNN-Indexado)
         - [PostgreSQL vs KNN](PostgreSQL-vs-KNN)
 
-6. [Resultados y Discusión](Resultados-y-Discusión)
+5. [Resultados y Discusión](Resultados-y-Discusión)
 
 7. [Conclusiones](Conclusiones)
 
