@@ -1,4 +1,4 @@
-``# Índice del Proyecto "Mapeando el Caos: Indexación y Organización de Datos No Estructurados para Datos Multimedia"
+# Índice del Proyecto "Mapeando el Caos: Indexación y Organización de Datos No Estructurados para Datos Multimedia"
 
 1. [Introducción ](introduccion.rmd )
     - Descripción del Proyecto
