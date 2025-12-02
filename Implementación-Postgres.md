@@ -1,4 +1,4 @@
-Título: Implementación en PostgreSQL (GIN)
+## **Implementación en PostgreSQL (GIN)**
 
 Un índice GIN implementa un índice invertido sobre estructuras B-Tree internas. Cada clave almacenada en el índice representa un elemento extraído del valor indexado (por ejemplo, un token en full-text search o un elemento de un array). Para cada clave, el índice mantiene una referencia a los heap tuples donde aparece. Esta referencia se almacena de dos formas: una posting list cuando el número de tuplas es pequeño y cabe dentro del tuple del índice; o una posting tree, que es un B-Tree separado cuando la lista crece más allá de ese límite. El índice principal es un B-Tree sobre las claves; las posting lists o posting trees cuelgan de cada entrada de ese árbol. Esto reduce el tamaño de las páginas, permite búsqueda logarítmica sobre claves y mantiene el acceso a las tuplas eficiente incluso cuando el número de documentos asociados a una clave se vuelve grande.
 <img width="1164" height="647" alt="posgrest" src="https://github.com/user-attachments/assets/306dfaba-4115-4fb3-8505-271ea93d6c8e" />
