@@ -1,9 +1,6 @@
 # Índice del Proyecto "Mapeando el Caos: Indexación y Organización de Datos No Estructurados para Datos Multimedia"
 
 1. [Introducción ](introduccion.rmd )
-    - [Descripción del Proyecto](Descripción-del-Proyecto)
-    - [Justificación de la Necesidad de una Base de Datos Multimodal](Justificación-de-la-Necesidad-de-una-Base-de-Datos-Multimodal)
-    - [Alcance del Proyecto](Alcance-del-Proyecto)
 
 2. Arquitectura del Proyecto
     - Visión General
