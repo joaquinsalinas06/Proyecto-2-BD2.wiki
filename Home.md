@@ -42,9 +42,3 @@
 7. Conclusión
     - Resumen de Logros
     - Áreas de Mejora y Trabajo Futuro
-
-8. Documentación Técnica y Código
-    - GitHub Repositorio
-    - Docker Compose
-
-9. [Bibliografía](#bibliografia)
